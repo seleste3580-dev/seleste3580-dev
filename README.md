@@ -91,7 +91,7 @@ UART • SPI • I2C
 
 
 
-## 📊 Animated GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=seleste3580-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000000&title_color=00F7FF&icon_color=00F7FF"/>
@@ -103,7 +103,7 @@ UART • SPI • I2C
 
 
 
-## 📈 Activity Graph (Neon)
+## 📈 Activity Graph 
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=seleste3580-dev&theme=tokyo-night&bg_color=000000&color=00F7FF&line=00F7FF&point=FFFFFF"/>
@@ -111,7 +111,7 @@ UART • SPI • I2C
 
 
 
-## 🏆 Animated Trophies
+## 🏆 Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=seleste3580-dev&theme=matrix&no-frame=true&margin-w=10&margin-h=10"/>
@@ -129,7 +129,7 @@ UART • SPI • I2C
 
 
 
-## 🐍 Contribution Snake (Animated)
+## 🐍 Contribution Snake  
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/seleste3580-dev/seleste3580-dev/output/github-contribution-grid-snake.svg"/>
@@ -157,7 +157,7 @@ UART • SPI • I2C
 
 ## 🧭 Roadmap
 
-\`\`\`
+\`\`\`   
 Rust Systems Programming      ███████████░░░ 80%
 
 Embedded (Bare Metal)            ██████████░░░░ 75%
