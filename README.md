@@ -1,15 +1,4 @@
-# ================================
-# CREATE PROFILE README REPO
-# ================================
 
-git clone https://github.com/seleste3580-dev/seleste3580-dev.git || mkdir seleste3580-dev && cd seleste3580-dev
-cd seleste3580-dev 2>/dev/null || true
-
-# ================================
-# WRITE README.md (FULL NEON PROFILE)
-# ================================
-
-cat << 'EOF' > README.md
 <!-- =========================
      ⚙️ NEON DARK PROFILE README
      ========================= -->
@@ -91,7 +80,6 @@ Bachelor of Science in **Microprocessor Technology & Instrumentation**
 <p align="center">
   ⚙️ SYSTEMS • SIGNALS • SILICON ⚙️
 </p>
-EOF
 <!--
 **seleste3580-dev/seleste3580-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
