@@ -22,14 +22,20 @@
 ## 🧠 whoami
 
 
-Name        : Waithaka Njoroge
-Role        : Systems Engineer • Embedded Developer
-Focus       : Rust • Bare Metal • RTOS • Microprocessors
-OS          : Kali Linux • Parrot OS • Ubuntu
+Name        : Waithaka Njoroge  
+
+Role        : Systems Engineer • Embedded Developer  
+
+Focus       : Rust • Bare Metal • RTOS • Microprocessors  
+
+OS          : Kali Linux • Parrot OS • Ubuntu    
+
 Location    : Nairobi, Kenya 🇰🇪
 
-Status      : ● ONLINE
-Mode        : BUILDING • DEBUGGING • SHIPPING
+Status      : ● ONLINE   
+
+Mode        : BUILDING • DEBUGGING • SHIPPING   
+
 Philosophy  : Control hardware. Eliminate abstraction.
 
 
@@ -40,7 +46,10 @@ Philosophy  : Control hardware. Eliminate abstraction.
 <img src="https://img.shields.io/badge/University%20of%20Nairobi-000000?style=for-the-badge&logoColor=00F7FF"/>
 
 BSc Microprocessor Technology & Instrumentation  
-Department of Physical Sciences  
+
+Faculty of Science and Technology 
+
+Department of Physics      
 
 
 
