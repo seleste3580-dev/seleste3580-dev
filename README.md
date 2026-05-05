@@ -21,9 +21,6 @@
 
 ## 🧠 whoami
 
-\`\`\`zsh
-┌──(waithaka㉿neon-core)-[~/systems]
-└─$ whoami
 
 Name        : Waithaka Njoroge
 Role        : Systems Engineer • Embedded Developer
@@ -34,7 +31,7 @@ Location    : Nairobi, Kenya 🇰🇪
 Status      : ● ONLINE
 Mode        : BUILDING • DEBUGGING • SHIPPING
 Philosophy  : Control hardware. Eliminate abstraction.
-\`\`\`
+
 
 
 
@@ -153,10 +150,15 @@ UART • SPI • I2C
 
 \`\`\`
 Rust Systems Programming      ███████████░░░ 80%
-Embedded (Bare Metal)        ██████████░░░░ 75%
-RTOS Development             █████████░░░░░ 70%
+
+Embedded (Bare Metal)            ██████████░░░░ 75%
+
+RTOS Development                        █████████░░░░░ 70%
+
 Low-Level Networking         ████████░░░░░░ 60%
+
 Instrumentation Systems      ███████░░░░░░░ 55%
+
 Kernel / OS Internals        █████░░░░░░░░░ 40%
 \`\`\`
 
