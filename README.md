@@ -1,9 +1,9 @@
 <!-- ========================================================= -->
-<!--   FUTURE SYSTEMS PROFILE | WAITHAKA NJOROGE               -->
+<!--   CYBER-PUNK SYSTEMS PROFILE | WAITHAKA NJOROGE          -->
 <!-- ========================================================= -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=1000&lines=Waithaka+Njoroge;Systems+Engineer;Low-Level+Builder;Rust%2C+Embedded%2C+Cloud;Building+Future+Systems" alt="Waithaka Njoroge" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=1000&lines=Waithaka+Njoroge;Embedded+Systems+Specialist;Rust+%26+Firmware+Engineer;Low-Level+Builder;Cyberpunk+Systems+Architect" alt="Waithaka Njoroge" />
 </h1>
 
 <p align="center">
@@ -11,17 +11,17 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-🦀-000000?style=for-the-badge" alt="Rust" />
-  <img src="https://img.shields.io/badge/Embedded-Systems-000000?style=for-the-badge" alt="Embedded Systems" />
-  <img src="https://img.shields.io/badge/Low-Level-Engineering-000000?style=for-the-badge" alt="Low Level Engineering" />
-  <img src="https://img.shields.io/badge/DevOps-AWS%20%7C%20Docker%20%7C%20K8s-000000?style=for-the-badge" alt="DevOps" />
+  <img src="https://img.shields.io/badge/Rust-🦀-000000?style=for-the-badge&logo=rust&logoColor=00F7FF" alt="Rust" />
+  <img src="https://img.shields.io/badge/Embedded-Rust-000000?style=for-the-badge&logo=rust&logoColor=00F7FF" alt="Embedded Rust" />
+  <img src="https://img.shields.io/badge/Embedded-C-000000?style=for-the-badge&logo=c&logoColor=00F7FF" alt="Embedded C" />
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00F7FF" alt="Python" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-ONLINE-22C55E?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/Location-Nairobi%2C%20Kenya-0EA5E9?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-Systems%20%7C%20Firmware%20%7C%20Cloud-7C3AED?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/OS-Kali%20%7C%20Ubuntu%20%7C%20Parrot-00F7FF?style=flat-square" alt="OS" />
+  <img src="https://img.shields.io/badge/Focus-Embedded%20Systems%20%7C%20Firmware-7C3AED?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Portfolio-seltec.dev-00F7FF?style=flat-square" alt="Portfolio" />
   <img src="https://komarev.com/ghpvc/?username=seleste3580-dev&label=Profile%20Views&color=00F7FF&style=flat-square" alt="Profile Views" />
 </p>
 
@@ -31,19 +31,17 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Name-Waithaka%20Njoroge-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Role-Systems%20Engineer-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Lens-Rust%20%7C%20Embedded%20%7C%20DevOps-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Role-Embedded%20Systems%20Engineer-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Rust%20%7C%20Firmware%20%7C%20RTOS-000000?style=for-the-badge" />
 </p>
 
-I design, build, and optimize systems that sit close to hardware while remaining production-ready in modern cloud-driven workflows.
+I build systems at the boundary of hardware and software — embedded firmware, low-level logic, RTOS-driven applications, and reliable performance-focused engineering.
 
-I’m driven by the intersection of low-level engineering, embedded systems, resilient software, and automation.
-
-- 🔧 Core focus: Rust, bare-metal development, microcontrollers, RTOS, firmware, instrumentation
-- ☁️ Secondary focus: AWS, Docker, CI/CD, Linux automation, cloud infrastructure
-- 🧪 Mindset: build from fundamentals, validate aggressively, simplify engineering complexity
-- 🗺️ Location: Nairobi, Kenya
-- 🚀 Mode: building • debugging • shipping • refining
+- 🔧 Core stack: Rust, Embedded Rust, Embedded C, Python, TypeScript, HTML, CSS, React
+- 🧠 Specialization: microcontrollers, firmware architecture, RTOS, instrumentation, bare metal
+- 🏗️ Philosophy: design for determinism, optimize for performance, keep the signal clean
+- 📍 Based in: Nairobi, Kenya
+- 🚀 Mode: designing • debugging • shipping • refining
 
 ---
 
@@ -59,69 +57,75 @@ Department of Physics
 
 ---
 
-## ⚙️ Tech Arsenal
+## ⚙️ Core Stack
 
-### 🦀 Systems Programming
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,python,go,js,ts,nodejs&theme=dark" alt="Systems Languages" />
-</p>
-
-### 🌐 Frontend & Backend
+### 🦀 Languages & Embedded Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,express,tailwind,bootstrap&theme=dark" alt="Frontend Backend" />
+  <img src="https://skillicons.dev/icons?i=rust,python,c,ts,html,css,react&theme=dark" alt="Core Stack" />
 </p>
 
-### 🐧 Operating Systems & Tooling
+- Rust
+- Embedded Rust
+- Embedded C
+- Python
+- TypeScript
+- HTML
+- CSS
+- React
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,git,github,gitlab,bash,cmake,make,arduino&theme=dark" alt="Linux Tooling" />
-</p>
-
-### ☁️ Cloud & DevOps
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,jenkins,githubactions,nginx&theme=dark" alt="Cloud DevOps" />
-</p>
-
-### 🗄️ Databases & Infra
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,sqlite,graphql&theme=dark" alt="Databases" />
-</p>
-
-### 🔬 Embedded & Hardware
+### 🔬 Embedded Systems Focus
 
 <p align="center">
   <img src="https://img.shields.io/badge/RTOS-Enabled-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Bare-Metal-Low-Level-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UART%20%7C%20SPI%20%7C%20I2C-Communication-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Interrupts%20%7C%20Timers%20%7C%20ADC-Systems-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RP2040%20%7C%20ESP32-Microcontrollers-000000?style=for-the-badge" />
 </p>
 
-- Bare-metal firmware design
-- RTOS scheduling and task orchestration
-- Interrupt handling, timers, PWM, ADC
-- Serial communication and sensor integration
-- Instrumentation and hardware signal processing
-- Linux + embedded hybrid system workflows
+- Bare-metal firmware
+- RTOS scheduling and task design
+- UART, SPI, I2C
+- Timers, PWM, ADC, interrupts
+- Sensor integration and signal processing
+- Hardware-software debugging and optimization
 
 ---
 
-## 🚀 Current Focus
+## 🐧 Operating System
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Systems-Programming-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embedded-Firmware-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Docker-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Automation-CI%2FCD-000000?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=linux" />
 </p>
 
-- Building efficient embedded + system software
-- Strengthening Linux automation and deployment pipelines
-- Improving hardware-software integration workflows
-- Exploring production-grade cloud and DevOps practices
+Kali Linux 🐉  
+Parrot OS 🦜  
+Ubuntu 🟠
+
+---
+
+## 🧰 Tooling
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,gitlab,bash,cmake,make,arduino&theme=dark" alt="Tooling" />
+</p>
+
+- Git / GitHub / GitLab
+- Bash / Shell automation
+- CMake / Make
+- Arduino development workflow
+- Linux-based debugging and system tooling
+
+---
+
+## 🗄️ Database
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgresql,sqlite&theme=dark" alt="Database" />
+</p>
+
+- PostgreSQL
+- SQLite
 
 ---
 
@@ -141,10 +145,10 @@ Department of Physics
 
 ---
 
-## 📈 Contribution Signals
+## 📈 Contribution Pulse
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seleste3580-dev&theme=tokyo-night&bg_color=000000&color=00F7FF&line=00F7FF&point=FFFFFF&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seleste3580-dev&theme=tokyo-night&bg_color=000000&color=00F7FF&line=00F7FF&point=FFFFFF&hide_border=true" alt="Contribution Activity" />
 </p>
 
 ---
@@ -152,28 +156,28 @@ Department of Physics
 ## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=seleste3580-dev&theme=matrix&no-frame=true&margin-w=8&margin-h=8" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=seleste3580-dev&theme=matrix&no-frame=true&margin-w=10&margin-h=8" alt="GitHub Trophies" />
 </p>
 
 ---
 
 ## 🧱 Engineering Philosophy
 
-> Systems • Signals • Silicon • Automation  
-> Build close to the machine. Understand the fundamentals. Design with precision.
+> Systems • Signals • Silicon • Precision  
+> Build with control. Understand the machine. Ship with confidence.
 
 ---
 
-## 🧭 Roadmap
+## 🧭 Progress Map
 
 ```text
 Rust Systems Programming         ████████████░░ 82%
-Embedded & Bare Metal            ███████████░░░ 78%
-RTOS & Firmware Design           ██████████░░░░ 72%
-Linux Automation                 █████████░░░░░ 68%
-Cloud & DevOps                   ████████░░░░░░ 62%
-Instrumentation & Hardware       ███████░░░░░░░ 58%
-Security & System Hardening      ██████░░░░░░░░ 48%
+Embedded Rust                   ███████████░░░ 78%
+Embedded C / Firmware           ██████████░░░░ 75%
+RTOS & Low-Level Design         █████████░░░░░ 70%
+Instrumentation / Hardware      ████████░░░░░░ 66%
+Python Automation               ███████░░░░░░░ 58%
+Frontend / React                ██████░░░░░░░░ 42%
 ```
 
 ---
