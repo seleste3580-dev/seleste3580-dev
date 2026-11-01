@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/Embedded-Rust-000000?style=for-the-badge&logo=rust&logoColor=00F7FF" alt="Embedded Rust" />
   <img src="https://img.shields.io/badge/Embedded-C-000000?style=for-the-badge&logo=c&logoColor=00F7FF" alt="Embedded C" />
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00F7FF" alt="Python" />
+  <img src="https://img.shields.io/badge/DevOps-AWS%20%7C%20Docker%20%7C%20CI%2FCD-000000?style=for-the-badge&logo=docker&logoColor=00F7FF" alt="DevOps" />
 </p>
 
 <p align="center">
@@ -38,6 +39,7 @@
 I build systems at the boundary of hardware and software — embedded firmware, low-level logic, RTOS-driven applications, and reliable performance-focused engineering.
 
 - 🔧 Core stack: Rust, Embedded Rust, Embedded C, Python, TypeScript, HTML, CSS, React
+- ☁️ DevOps lens: AWS, Docker, CI/CD, Linux automation, deployment pipelines
 - 🧠 Specialization: microcontrollers, firmware architecture, RTOS, instrumentation, bare metal
 - 🏗️ Philosophy: design for determinism, optimize for performance, keep the signal clean
 - 📍 Based in: Nairobi, Kenya
@@ -89,6 +91,19 @@ Department of Physics
 - Timers, PWM, ADC, interrupts
 - Sensor integration and signal processing
 - Hardware-software debugging and optimization
+
+### ☁️ DevOps & Automation
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,terraform,ansible&theme=dark" alt="DevOps" />
+</p>
+
+- AWS
+- Docker
+- Kubernetes
+- CI/CD automation
+- Infrastructure tooling
+- Deployment pipeline management
 
 ---
 
@@ -178,6 +193,7 @@ RTOS & Low-Level Design         █████████░░░░░ 70%
 Instrumentation / Hardware      ████████░░░░░░ 66%
 Python Automation               ███████░░░░░░░ 58%
 Frontend / React                ██████░░░░░░░░ 42%
+DevOps / Cloud                  ██████░░░░░░░░ 40%
 ```
 
 ---
