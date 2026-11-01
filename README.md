@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-🦀-000000?style=for-the-badge&logo=rust&logoColor=00F7FF" alt="Rust" />
-  <img src="https://img.shields.io/badge/Embedded-Systems-000000?style=for-the-badge&logo=arduino&logoColor=00F7FF" alt="Embedded Systems" />
-  <img src="https://img.shields.io/badge/Low-Level-Engineering-000000?style=for-the-badge&logo=linux&logoColor=00F7FF" alt="Low Level Engineering" />
-  <img src="https://img.shields.io/badge/DevOps-AWS%20%7C%20Docker%20%7C%20K8s-000000?style=for-the-badge&logo=docker&logoColor=00F7FF" alt="DevOps" />
+  <img src="https://img.shields.io/badge/Rust-🦀-000000?style=for-the-badge" alt="Rust" />
+  <img src="https://img.shields.io/badge/Embedded-Systems-000000?style=for-the-badge" alt="Embedded Systems" />
+  <img src="https://img.shields.io/badge/Low-Level-Engineering-000000?style=for-the-badge" alt="Low Level Engineering" />
+  <img src="https://img.shields.io/badge/DevOps-AWS%20%7C%20Docker%20%7C%20K8s-000000?style=for-the-badge" alt="DevOps" />
 </p>
 
 <p align="center">
@@ -30,9 +30,9 @@
 ## 🧠 whoami
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Name-Waithaka%20Njoroge-000000?style=for-the-badge&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/Role-Systems%20Engineer-000000?style=for-the-badge&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/Lens-Rust%20%7C%20Embedded%20%7C%20DevOps-000000?style=for-the-badge&logoColor=00F7FF" />
+  <img src="https://img.shields.io/badge/Name-Waithaka%20Njoroge-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Role-Systems%20Engineer-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Lens-Rust%20%7C%20Embedded%20%7C%20DevOps-000000?style=for-the-badge" />
 </p>
 
 I design, build, and optimize systems that sit close to hardware while remaining production-ready in modern cloud-driven workflows.
@@ -50,7 +50,7 @@ I’m driven by the intersection of low-level engineering, embedded systems, res
 ## 🎓 Education
 
 <p align="center">
-  <img src="https://img.shields.io/badge/University%20of%20Nairobi-000000?style=for-the-badge&logoColor=00F7FF" />
+  <img src="https://img.shields.io/badge/University%20of%20Nairobi-000000?style=for-the-badge" />
 </p>
 
 BSc in Microprocessor Technology & Instrumentation  
@@ -94,10 +94,10 @@ Department of Physics
 ### 🔬 Embedded & Hardware
 
 <p align="center">
-  <img src="https://img.shields.io/badge/RTOS-Enabled-000000?style=for-the-badge&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/Bare-Metal-Low-Level-000000?style=for-the-badge&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/UART%20%7C%20SPI%20%7C%20I2C-Communication-000000?style=for-the-badge&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/RP2040%20%7C%20ESP32-Microcontrollers-000000?style=for-the-badge&logoColor=00F7FF" />
+  <img src="https://img.shields.io/badge/RTOS-Enabled-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Bare-Metal-Low-Level-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UART%20%7C%20SPI%20%7C%20I2C-Communication-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RP2040%20%7C%20ESP32-Microcontrollers-000000?style=for-the-badge" />
 </p>
 
 - Bare-metal firmware design
@@ -112,10 +112,10 @@ Department of Physics
 ## 🚀 Current Focus
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Systems-Programming-000000?style=for-the-badge&logo=rust&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/Embedded-Firmware-000000?style=for-the-badge&logo=arduino&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Docker-000000?style=for-the-badge&logo=docker&logoColor=00F7FF" />
-  <img src="https://img.shields.io/badge/Automation-CI%2FCD-000000?style=for-the-badge&logo=githubactions&logoColor=00F7FF" />
+  <img src="https://img.shields.io/badge/Systems-Programming-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Embedded-Firmware-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Docker-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Automation-CI%2FCD-000000?style=for-the-badge" />
 </p>
 
 - Building efficient embedded + system software
@@ -157,14 +157,6 @@ Department of Physics
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/seleste3580-dev/seleste3580-dev/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
-</p>
-
----
-
 ## 🧱 Engineering Philosophy
 
 > Systems • Signals • Silicon • Automation  
@@ -180,7 +172,7 @@ Embedded & Bare Metal            ███████████░░░ 78%
 RTOS & Firmware Design           ██████████░░░░ 72%
 Linux Automation                 █████████░░░░░ 68%
 Cloud & DevOps                   ████████░░░░░░ 62%
-Instrumentation & Hardware      ███████░░░░░░░ 58%
+Instrumentation & Hardware       ███████░░░░░░░ 58%
 Security & System Hardening      ██████░░░░░░░░ 48%
 ```
 
@@ -192,13 +184,13 @@ Security & System Hardening      ██████░░░░░░░░ 48%
   <a href="https://github.com/seleste3580-dev">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/your-profile/">
+  <a href="https://www.linkedin.com/in/seleste3580-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:waithaka.njoroge3580@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://yourportfolio.com">
+  <a href="https://seltec.dev">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
