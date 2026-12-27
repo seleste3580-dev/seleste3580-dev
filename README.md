@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Waithaka+Njoroge;Embedded+Systems+Engineer;Rust+%26+Firmware+Developer;Microcontrollers+%7C+RTOS+%7C+Bare+Metal" alt="Waithaka Njoroge — Embedded Systems Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Waithaka+Njoroge;Embedded+Systems+%26+Firmware+Engineer;Rust+Backend+Developer;Full-Stack+Engineer+%E2%80%94+React+%2B+TypeScript;DevOps+%26+Cloud+%E2%80%94+AWS+%2F+Docker+%2F+K8s;Microcontrollers+%7C+RTOS+%7C+Bare+Metal" alt="Waithaka Njoroge — Multi-disciplinary engineer" />
 </h1>
 
 <p align="center">
@@ -14,11 +14,15 @@
 
 ### About
 
-Embedded systems engineer based in Nairobi. I work at the boundary of hardware and software — Rust and C firmware, RTOS-driven applications, microcontrollers (ESP32, RP2040) and the DevOps that gets them deployed. Currently building production systems in Rust end-to-end: from device firmware through to backend and cloud infrastructure.
+Multi-disciplinary engineer based in Nairobi, working the full stack from silicon to UI.
+I ship bare-metal and RTOS firmware on ESP32 / RP2040, write production backends in Rust (Axum, Tokio), build React + TypeScript frontends, and run the AWS + Docker + Kubernetes that holds it all together. I care about deterministic systems — the kind that keep running when nobody is watching.
 
-- Specialising in: bare-metal firmware, RTOS task design, instrumentation, sensor fusion
-- Building with: Rust, Embedded Rust, Embedded C, TypeScript, Python
-- Learning deeper: Zephyr, embedded ML, low-power design
+- **Embedded & firmware** — Rust, C, RTOS, bare-metal, sensor fusion, OTA, instrumentation
+- **Backend** — Rust (Axum, Tokio, SQLx), Node.js, PostgreSQL, Redis, message queues
+- **Frontend** — React, TypeScript, Vite, Tailwind, modern web platforms
+- **DevOps & cloud** — AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, NGINX
+- **Mobile** — Kotlin / Android
+- **Security & tooling** — Linux (Kali, Parrot, Ubuntu), network scanning, pen-testing fundamentals
 - Reach me at: **waithaka.njoroge3580@gmail.com**
 
 ---
@@ -87,6 +91,17 @@ _Department of Physics · Faculty of Science and Technology_
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+**Operating Systems & Build Tooling**
+
+<p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Parrot%20OS-15B3B4?style=for-the-badge&logo=parrotsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" />
+  <img src="https://img.shields.io/badge/Make-427819?style=for-the-badge&logo=gnu&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
 </p>
 
 ---
