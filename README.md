@@ -41,27 +41,62 @@
 **What I do, by domain**
 
 - **🔩 Embedded & firmware** — Rust, C, RTOS, bare-metal, sensor fusion, OTA, instrumentation
-- **🦀 Backend** — Rust (Axum, Tokio, SQLx), Node.js, PostgreSQL, Redis, message queues
+- **🦀 Backend** — Rust (Axum, Tokio, SQLx), FastAPI, PostgreSQL, Redis
 - **💻 Frontend** — React, TypeScript, Vite, Tailwind, modern web platforms
-- **☁️ DevOps & cloud** — AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, NGINX
-- **📱 Mobile** — Kotlin / Android
+- **☁️ DevOps & cloud** — AWS, Docker, Kubernetes, GitHub Actions, NGINX
 - **🛡️ Security & tooling** — Linux (Kali, Parrot, Ubuntu), network scanning, pen-testing fundamentals
 
 📫 Reach me at **waithaka.njoroge3580@gmail.com**
 
 <br/>
 
-## 🎓 Education
+## 🎓 Education &amp; Training
 
-<p align="center">
-  <img src="https://img.shields.io/badge/BSc-Microprocessor%20Technology%20%26%20Instrumentation-0b0f1a?style=for-the-badge&logo=academia&logoColor=38BDF8&labelColor=1e3a8a" alt="BSc Degree" />
-</p>
+<table align="center">
+<tr>
+<td width="140" align="center" valign="middle">
+  <img src="./.github/assets/edu/uon.gif" width="110" alt="University of Nairobi" />
+</td>
+<td valign="middle">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/University%20of%20Nairobi-004B87?style=for-the-badge&logo=googlescholar&logoColor=white" />
-  <img src="https://img.shields.io/badge/Faculty%20of%20Science%20%26%20Technology-0b0f1a?style=for-the-badge&logo=bookstack&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Department%20of%20Physics-0b0f1a?style=for-the-badge&logo=atom&logoColor=38BDF8" />
-</p>
+**BSc, Microprocessor Technology &amp; Instrumentation**
+_University of Nairobi_ — Department of Physics, Faculty of Science &amp; Technology
+<br/>
+<img src="https://img.shields.io/badge/Degree-BSc-0b0f1a?style=flat-square&labelColor=1e3a8a" />
+<img src="https://img.shields.io/badge/Focus-Microprocessors%20%26%20Instrumentation-0b0f1a?style=flat-square&logo=rust&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Department-Physics-0b0f1a?style=flat-square&logo=atom&logoColor=38BDF8" />
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/AFRITEC-15B3B4?style=for-the-badge&labelColor=0b0f1a" alt="Afritec" />
+</td>
+<td valign="middle">
+
+**Embedded Systems Training**
+_Afritec_ — practical embedded systems and firmware development.
+<br/>
+<img src="https://img.shields.io/badge/Track-Embedded%20Systems-0b0f1a?style=flat-square&logo=espressif&logoColor=white" />
+<img src="https://img.shields.io/badge/Hands--on-Firmware%20%2F%20Hardware-0b0f1a?style=flat-square&logo=arduino&logoColor=38BDF8" />
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/GEARBOX-E7352C?style=for-the-badge&labelColor=0b0f1a" alt="Gearbox Kenya" />
+</td>
+<td valign="middle">
+
+**Embedded Systems Training**
+_Gearbox Kenya_ — Nairobi makerspace; rapid prototyping, PCB fabrication and hardware/software integration.
+<br/>
+<img src="https://img.shields.io/badge/Track-Embedded%20Systems-0b0f1a?style=flat-square&logo=espressif&logoColor=white" />
+<img src="https://img.shields.io/badge/Hands--on-Prototyping%20%2F%20PCB-0b0f1a?style=flat-square&logo=kicad&logoColor=white" />
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -76,7 +111,6 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -106,8 +140,6 @@
   <img src="https://img.shields.io/badge/Axum-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/Tokio-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLx-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
@@ -126,8 +158,6 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" />
 </p>
@@ -136,9 +166,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
 ### 🐧 Operating Systems
