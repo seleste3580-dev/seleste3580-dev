@@ -69,10 +69,10 @@ _University of Nairobi_ — Department of Physics, Faculty of Science &amp; Tech
 </td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle">
-  <img src="./.github/assets/edu/afretec.svg" width="115" alt="AFRETEC Network" />
+<td width="220" align="center" valign="middle">
+  <img src="./.github/assets/edu/afretec.svg" width="210" alt="AFRETEC Network" />
   <br/><br/>
-  <img src="./.github/assets/edu/gearbox.png" width="115" alt="Gearbox Europlacer" />
+  <img src="./.github/assets/edu/gearbox.png" width="170" alt="Gearbox Europlacer" />
 </td>
 <td valign="middle">
 
