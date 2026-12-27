@@ -70,29 +70,30 @@ _University of Nairobi_ — Department of Physics, Faculty of Science &amp; Tech
 </tr>
 <tr>
 <td width="140" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/AFRITEC-15B3B4?style=for-the-badge&labelColor=0b0f1a" alt="Afritec" />
+  <img src="./.github/assets/edu/afretec.svg" width="120" alt="AFRETEC Network" />
 </td>
 <td valign="middle">
 
-**Embedded Systems Training**
-_Afritec_ — practical embedded systems and firmware development.
+**Embedded Systems Training &amp; Research**
+_AFRETEC Network_ (African Engineering &amp; Technology Network, led by CMU-Africa) — pan-African engineering and technology collaboration focused on research, scholarships and inclusive digital growth.
 <br/>
 <img src="https://img.shields.io/badge/Track-Embedded%20Systems-0b0f1a?style=flat-square&logo=espressif&logoColor=white" />
-<img src="https://img.shields.io/badge/Hands--on-Firmware%20%2F%20Hardware-0b0f1a?style=flat-square&logo=arduino&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Research-Pan--African-0b0f1a?style=flat-square&logo=googlescholar&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Network-CMU--Africa%20Led-0b0f1a?style=flat-square&logo=carnegiemellon&logoColor=38BDF8" />
 
 </td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/GEARBOX-E7352C?style=for-the-badge&labelColor=0b0f1a" alt="Gearbox Kenya" />
+  <img src="./.github/assets/edu/gearbox.png" width="120" alt="Gearbox Europlacer (Gearbox Kenya)" />
 </td>
 <td valign="middle">
 
 **Embedded Systems Training**
-_Gearbox Kenya_ — Nairobi makerspace; rapid prototyping, PCB fabrication and hardware/software integration.
+_Gearbox Europlacer_ — Kenya's leading electronics manufacturing hub (Nairobi): PCB design and fabrication, rapid prototyping and hardware/software integration.
 <br/>
 <img src="https://img.shields.io/badge/Track-Embedded%20Systems-0b0f1a?style=flat-square&logo=espressif&logoColor=white" />
-<img src="https://img.shields.io/badge/Hands--on-Prototyping%20%2F%20PCB-0b0f1a?style=flat-square&logo=kicad&logoColor=white" />
+<img src="https://img.shields.io/badge/Hands--on-PCB%20%2F%20Prototyping-0b0f1a?style=flat-square&logo=kicad&logoColor=white" />
 
 </td>
 </tr>
