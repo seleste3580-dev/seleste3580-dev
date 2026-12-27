@@ -255,7 +255,7 @@ Over-the-air firmware updates for the ESP32 — the pattern I ship into every co
 ## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=seleste3580-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=10&column=4&rank=-?" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=seleste3580-dev&theme=tokyonight&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies" />
 </p>
 
 <br/>
